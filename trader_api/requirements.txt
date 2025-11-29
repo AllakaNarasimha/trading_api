@@ -1,0 +1,61 @@
+# Trading API Requirements
+
+# ============================================
+# CORE DEPENDENCIES (Required)
+# ============================================
+# HTTP client library - used for API requests
+requests>=2.28.0
+
+# SSL certificate support - required for secure HTTPS connections
+certifi>=2023.0.0
+
+# ============================================
+# API-SPECIFIC DEPENDENCIES (Required)
+# ============================================
+# Dhan HQ API SDK - for Dhan trading API integration
+dhanhq>=2.0.2
+
+# Fyers API v3 SDK - for Fyers trading API integration
+fyers-apiv3>=3.1.7
+
+# Windows SSL certificate support - for Fyers API on Windows systems
+python-certifi-win32>=1.6.0
+
+# ============================================
+# DATA HANDLING DEPENDENCIES
+# ============================================
+# DataFrame and data processing library
+pandas>=1.5.0
+
+# Numerical computing library - used with pandas for data manipulation
+numpy>=1.23.0
+
+# ============================================
+# OPTIONAL DEPENDENCIES
+# ============================================
+# Async HTTP operations (if needed for future async API support)
+aiohttp>=3.8.0
+
+# ============================================
+# DEVELOPMENT DEPENDENCIES (Optional)
+# ============================================
+# Testing framework
+pytest>=7.2.0
+
+# Code formatter for consistency
+black>=22.12.0
+
+# Code linter for quality checks
+flake8>=5.0.0
+
+# Static type checker for Python
+mypy>=0.991
+
+# ============================================
+# DOCUMENTATION DEPENDENCIES (Optional)
+# ============================================
+# Documentation generator
+sphinx>=5.3.0
+
+# Read the Docs theme for Sphinx documentation
+sphinx-rtd-theme>=1.1.0

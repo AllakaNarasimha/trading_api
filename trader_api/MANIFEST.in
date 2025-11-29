@@ -1,0 +1,8 @@
+include README.md
+include LICENSE
+include requirements.txt
+include config.xml
+recursive-include trading_api *.py
+recursive-include trading_api/interfaces *.py
+recursive-include trading_api/implementations *.py
+recursive-include trading_api/utils *.py
