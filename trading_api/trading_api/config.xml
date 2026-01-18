@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trading_api_config>
+    <!-- Dhan API Configuration -->
+    <dhan>
+        <!-- Method 1: Direct Token (24hr validity) -->
+        <client_id>2511093714</client_id>
+        <access_token>YeyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbkNvbnN1bWVyVHlwZSI6IlNFTEYiLCJwYXJ0bmVySWQiOiIiLCJkaGFuQ2xpZW50SWQiOiIyNTExMDkzNzE0Iiwid2ViaG9va1VybCI6Imh0dHA6Ly9sb2NhbGhvc3Q6ODAwMCIsImlzcyI6ImRoYW4iLCJleHAiOjE3NjUyOTEyMDl9.5IqPEzNxHNrFtrgX44M-p0REwKi8TP56u7EzBJrW3lreugTXkMNyp_ZT9_WdTh3wdG5YtWYnkZ3AKuVn7UFtKQ</access_token>
+        
+        <!-- Method 2: OAuth Flow (app_id + app_secret) -->
+        <!-- Uncomment below and comment access_token above to use OAuth -->
+        <app_id>038b2a68</app_id>
+        <app_secret>1306d8f1-a750-4939-bfdd-61471f13c516</app_secret>
+        <!-- <callback_url>http://localhost:8000/callback</callback_url> -->
+        
+        <base_url>https://api.dhan.co/v2</base_url>
+    </dhan>
+    
+    <!-- Fyers API Configuration -->
+    <fyers>
+        <app_id>VBYFHBIOSI-100</app_id>
+        <app_secret>28J3QQV0AV</app_secret>
+        <access_token></access_token>
+        <refresh_token></refresh_token>
+        <callback_url>http://localhost:8000</callback_url>
+        <response_type>code</response_type>
+        <state>state</state>
+        <grant_type>authorization_code</grant_type>
+        <base_url>https://api.fyers.in/api/v3</base_url>
+    </fyers>
+    
+    <!-- General Settings -->
+    <settings>
+        <!-- Request timeout in seconds -->
+        <request_timeout>30</request_timeout>
+        
+        <!-- Logging level: DEBUG, INFO, WARNING, ERROR, CRITICAL -->
+        <log_level>INFO</log_level>
+        
+        <!-- Log file path -->
+        <log_file>trading_api.log</log_file>
+        
+        <!-- Price update interval in seconds -->
+        <price_update_interval>1</price_update_interval>
+        
+        <!-- Database URL (optional) -->
+        <database_url></database_url>
+    </settings>
+    
+    <!-- Option Chain Monitor API Configuration -->
+    <option_monitor>
+        <!-- API Server Settings -->
+        <api_host>0.0.0.0</api_host>
+        <api_port>5000</api_port>
+        
+        <!-- Monitor Settings -->
+        <auto_start>true</auto_start>
+        <default_strikes>15</default_strikes>
+        <max_symbols>30</max_symbols>
+        
+        <!-- Option Chain Fetch Duration in seconds -->
+        <!-- Time to wait between each polling iteration -->
+        <option_chain_fetch_duration>1</option_chain_fetch_duration>
+        
+        <!-- Health Check Monitor Interval in seconds -->
+        <!-- How often to check if polling thread is still running -->
+        <!-- 300 = 5 minutes, 900 = 15 minutes -->
+        <health_check_interval>120</health_check_interval>
+        
+        <!-- CSV Export Settings -->
+        <!-- Enable/disable CSV export of option chain data -->
+        <csv_export_enabled>true</csv_export_enabled>
+        
+        <!-- Cutoff Timer Settings -->
+        <!-- Enable automatic shutdown at specified time -->
+        <cutoff_enabled>true</cutoff_enabled>
+        <!-- Cutoff time in 24-hour format -->
+        <cutoff_hour>8</cutoff_hour>
+        <cutoff_minute>35</cutoff_minute>
+        
+        <!-- Symbols to Monitor -->
+        <!-- poll_seconds: comma-separated list of seconds (0-59) to poll at -->
+        <!-- strikes: number of strikes to fetch (optional, defaults to default_strikes) -->
+        <symbols>
+            <symbol name="BSE:SENSEX-INDEX" />
+            <symbol name="NSE:NIFTY50-INDEX" />
+            <symbol name="NSE:NIFTYBANK-INDEX" />
+            <symbol name="NSE:ICICIAMC-EQ" />
+            <symbol name="NSE:HYUNDAI-EQ" />
+            <symbol name="NSE:GRAVITA-EQ" />
+            <symbol name="NSE:ZENTEC-EQ" />
+            <symbol name="NSE:LTTS-EQ" />
+            <symbol name="NSE:INFY-EQ" />
+            <symbol name="NSE:TCS-EQ" />
+            <symbol name="NSE:TATACONSUM-EQ" />
+            <symbol name="NSE:TATASTEEL-EQ" />
+            <symbol name="NSE:CGPOWER-EQ" />
+            <symbol name="NSE:NCC-EQ" />
+            <symbol name="NSE:BAJAJFINSV-EQ" />
+            <symbol name="NSE:BDL-EQ" />
+            <symbol name="NSE:GRSE-EQ" />
+            <symbol name="NSE:TORNTPHARM-EQ" />
+            <symbol name="NSE:WAAREEENER-EQ" />
+            <symbol name="NSE:COLPAL-EQ" />
+            <symbol name="NSE:MAZDOCK-EQ" />
+            <symbol name="NSE:HAL-EQ" />
+            <symbol name="NSE:COCHINSHIP-EQ" />
+        </symbols>
+    </option_monitor>
+    
+    <!-- Historical Data Configuration -->
+    <historical_data>
+        <!-- Enable/disable historical data fetching -->
+        <enabled>true</enabled>
+        <!-- Number of days back to fetch historical data -->
+        <backdays>1</backdays>
+        <!-- Duration interval: 1, 2, 3, 5, 10, 15, 20, 30 (minutes) -->
+        <duration>1</duration>
+        <!-- Enable/disable CSV export of historical data -->
+        <csv_export_enabled>true</csv_export_enabled>
+        <!-- Symbols to fetch historical data for -->
+        <symbols>
+            <symbol name="BSE:SENSEX-INDEX" />
+            <symbol name="NSE:NIFTY50-INDEX" />
+            <symbol name="NSE:NIFTYBANK-INDEX" />
+            <symbol name="NSE:ICICIAMC-EQ" />
+            <symbol name="NSE:HYUNDAI-EQ" />
+            <symbol name="NSE:GRAVITA-EQ" />
+            <symbol name="NSE:ZENTEC-EQ" />
+            <symbol name="NSE:LTTS-EQ" />
+            <symbol name="NSE:INFY-EQ" />
+            <symbol name="NSE:TCS-EQ" />
+            <symbol name="NSE:TATACONSUM-EQ" />
+            <symbol name="NSE:TATASTEEL-EQ" />
+            <symbol name="NSE:CGPOWER-EQ" />
+            <symbol name="NSE:NCC-EQ" />
+            <symbol name="NSE:BAJAJFINSV-EQ" />
+            <symbol name="NSE:BDL-EQ" />
+            <symbol name="NSE:GRSE-EQ" />
+            <symbol name="NSE:TORNTPHARM-EQ" />
+            <symbol name="NSE:WAAREEENER-EQ" />
+            <symbol name="NSE:COLPAL-EQ" />
+            <symbol name="NSE:MAZDOCK-EQ" />
+            <symbol name="NSE:HAL-EQ" />
+            <symbol name="NSE:COCHINSHIP-EQ" />
+        </symbols>
+    </historical_data>
+    
+    <!-- Live Data (Real-time Prices) Configuration -->
+    <live_data>
+        <!-- Enable/disable live price streaming -->
+        <enabled>true</enabled>
+        <!-- Symbols to stream live prices for -->
+        <csv_export_enabled>true</csv_export_enabled>
+        <symbols>
+            <symbol name="BSE:SENSEX-INDEX" />
+            <symbol name="NSE:NIFTY50-INDEX" />
+            <symbol name="NSE:NIFTYBANK-INDEX" />
+            <symbol name="NSE:ICICIAMC-EQ" />
+            <symbol name="NSE:HYUNDAI-EQ" />
+            <symbol name="NSE:GRAVITA-EQ" />
+            <symbol name="NSE:ZENTEC-EQ" />
+            <symbol name="NSE:LTTS-EQ" />
+            <symbol name="NSE:INFY-EQ" />
+            <symbol name="NSE:TCS-EQ" />
+            <symbol name="NSE:TATACONSUM-EQ" />
+            <symbol name="NSE:TATASTEEL-EQ" />
+            <symbol name="NSE:CGPOWER-EQ" />
+            <symbol name="NSE:NCC-EQ" />
+            <symbol name="NSE:BAJAJFINSV-EQ" />
+            <symbol name="NSE:BDL-EQ" />
+            <symbol name="NSE:GRSE-EQ" />
+            <symbol name="NSE:TORNTPHARM-EQ" />
+            <symbol name="NSE:WAAREEENER-EQ" />
+            <symbol name="NSE:COLPAL-EQ" />
+            <symbol name="NSE:MAZDOCK-EQ" />
+            <symbol name="NSE:HAL-EQ" />
+            <symbol name="NSE:COCHINSHIP-EQ" />
+        </symbols>
+    </live_data>
+</trading_api_config>

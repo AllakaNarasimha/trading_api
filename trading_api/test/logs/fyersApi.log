@@ -1,0 +1,33 @@
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000CE']}
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000CE', 'NSE:NIFTY25NOV24000PE']}
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000CE', 'NSE:NIFTY25NOV24000PE', 'NSE:NIFTY25NOV2410000CE']}
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000CE', 'NSE:NIFTY25NOV24000PE', 'NSE:NIFTY25NOV2410000CE']}
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000PE', 'NSE:NIFTY25NOV2410000CE']}
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV2410000CE']}
+Error stopping price WebSocket: 'FyersDataSocket' object has no attribute 'close'
+{'API': '/funds', 'Error': {'code': -16, 'message': 'Could not authenticate the user', 's': 'error'}}
+OAuth login error: 'FyersAPI' object has no attribute 'funds'
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000CE']}
+Error stopping price WebSocket: 'FyersDataSocket' object has no attribute 'close'
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000CE']}
+Price WebSocket error: Connection to remote host was lost.
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000CE']}
+Error stopping price WebSocket: 'FyersDataSocket' object has no attribute 'close'
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000CE']}
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000CE']}
+Error stopping price WebSocket: 'FyersDataSocket' object has no attribute 'close'
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000CE']}
+Price WebSocket error: Connection to remote host was lost.
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000CE']}
+Error stopping price WebSocket: 'FyersDataSocket' object has no attribute 'close'
+Price WebSocket error: {'code': -300, 'message': 'Please provide a valid symbol', 's': 'error', 'type': 'sub', 'invalid_symbols': ['NSE:NIFTY25NOV24000CE']}
+{'API': '/funds', 'Error': {'code': -16, 'message': 'Could not authenticate the user', 's': 'error'}}
+Error handling auth code: 'FyersAPI' object has no attribute '_exchange_auth_code'
+Failed to exchange authorization code for tokens
+{'API': '/funds', 'Error': {'code': -16, 'message': 'Could not authenticate the user', 's': 'error'}}
+Failed to receive authorization response
+{'API': '/funds', 'Error': {'code': -16, 'message': 'Could not authenticate the user', 's': 'error'}}
+Failed to receive authorization response
+{'API': '/funds', 'Error': {'code': -16, 'message': 'Could not authenticate the user', 's': 'error'}}
+{'API': '/funds', 'Error': {'code': -16, 'message': 'Could not authenticate the user', 's': 'error'}}
+Failed to receive authorization response

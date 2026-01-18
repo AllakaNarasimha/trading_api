@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trading-api"
+version = "1.0.0"
+description = "A unified API for multiple trading platforms (Dhan, Fyers)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+authors = [
+    {name = "Your Name", email = "your.email@example.com"},
+]
+keywords = ["trading", "api", "dhan", "fyers", "broker", "stock", "market"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Office/Business :: Financial :: Point-Of-Sale",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+    "requests==2.31.0",
+    "certifi==2026.1.4",
+    "dhanhq==2.0.2",
+    "fyers-apiv3==3.1.7",
+    "python-certifi-win32==1.6.1",
+    "pandas==2.3.3",
+    "numpy==2.4.1",
+    "aiohttp==3.9.3",
+    "pytest==9.0.2",
+    "black==25.12.0",
+    "flake8==7.3.0",
+    "mypy==1.19.1",
+    "sphinx==8.2.3",
+    "sphinx-rtd-theme==3.0.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.2.0",
+    "black>=22.12.0",
+    "flake8>=5.0.0",
+    "mypy>=0.991",
+]
+data = [
+    "pandas>=1.5.0",
+    "numpy>=1.23.0",
+]
+async = [
+    "aiohttp>=3.8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/trading_api"
+Documentation = "https://github.com/yourusername/trading_api/wiki"
+Repository = "https://github.com/yourusername/trading_api"
+Issues = "https://github.com/yourusername/trading_api/issues"
+
+[project.scripts]
+trading-api = "trading_api.main:main"
+
+[tool.setuptools.packages.find]
+include = ["trading_api*"]
+
+[tool.setuptools.package-data]
+trading_api = ["py.typed"]
+
+[tool.setuptools_scm]
