@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<trading_api_config>
+    <!-- Dhan API Configuration -->
+    <dhan>
+        <!-- Method 1: Direct Token (24hr validity) -->
+        <!-- <client_id>2511093714</client_id> -->
+        <!-- <access_token>YeyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbkNvbnN1bWVyVHlwZSI6IlNFTEYiLCJwYXJ0bmVySWQiOiIiLCJkaGFuQ2xpZW50SWQiOiIyNTExMDkzNzE0Iiwid2ViaG9va1VybCI6Imh0dHA6Ly9sb2NhbGhvc3Q6ODAwMCIsImlzcyI6ImRoYW4iLCJleHAiOjE3NjUyOTEyMDl9.5IqPEzNxHNrFtrgX44M-p0REwKi8TP56u7EzBJrW3lreugTXkMNyp_ZT9_WdTh3wdG5YtWYnkZ3AKuVn7UFtKQ</access_token> -->
+        
+        <!-- Method 2: OAuth Flow (app_id + app_secret) -->
+        <!-- Uncomment below and comment access_token above to use OAuth -->
+        <client_id>2511093714</client_id>
+        <access_token></access_token>
+        <app_id>038b2a68</app_id>
+        <app_secret>1306d8f1-a750-4939-bfdd-61471f13c516</app_secret>
+        <callback_url>http://localhost:8000</callback_url>
+        
+        <base_url>https://api.dhan.co/v2</base_url>
+    </dhan>
+    
+    <!-- Fyers API Configuration -->
+    <fyers>
+        <app_id>VBYFHBIOSI-100</app_id>
+        <app_secret>28J3QQV0AV</app_secret>
+        <access_token></access_token>
+        <callback_url>http://127.0.0.1:8000</callback_url>
+        <response_type>code</response_type>
+        <state>state</state>
+        <grant_type>authorization_code</grant_type>
+        <base_url>https://api.fyers.in/api/v3</base_url>
+    </fyers>
+    
+    <!-- General Settings -->
+    <settings>
+        <!-- Request timeout in seconds -->
+        <request_timeout>30</request_timeout>
+        
+        <!-- Logging level: DEBUG, INFO, WARNING, ERROR, CRITICAL -->
+        <log_level>INFO</log_level>
+        
+        <!-- Log file path -->
+        <log_file>trading_api.log</log_file>
+        
+        <!-- Price update interval in seconds -->
+        <price_update_interval>1</price_update_interval>
+        
+        <!-- Database URL (optional) -->
+        <database_url></database_url>
+        
+        <!-- Token directory for storing authentication tokens -->
+        <token_dir>D:\OCCollector\install_monitor\.tokens</token_dir>
+        
+        <!-- Test mode flag -->
+        <test_mode>false</test_mode>
+    </settings>
+    
+    <!-- Retry Manager Configuration -->
+    <retry>
+        <!-- Cutoff time for retries (HH:MM format, 24-hour) - when to stop retrying -->
+        <!-- Default: 15:40 (3:40 PM IST) - Market close time -->
+        <cutoff_time>15:40</cutoff_time>
+        
+        <!-- Market open time (HH:MM format, 24-hour) -->
+        <!-- Default: 09:15 (9:15 AM IST) -->
+        <market_open_time>09:15</market_open_time>
+        
+        <!-- Market close time (HH:MM format, 24-hour) -->
+        <!-- Default: 15:30 (3:30 PM IST) -->
+        <market_close_time>15:30</market_close_time>
+        
+        <!-- Number of initial fast retry attempts -->
+        <!-- Default: 3 -->
+        <initial_retry_count>3</initial_retry_count>
+        
+        <!-- Delays for initial retries (comma-separated seconds) -->
+        <!-- Default: 1,2,4 (1 second, 2 seconds, 4 seconds) -->
+        <initial_retry_delays>1,2,4</initial_retry_delays>
+        
+        <!-- Interval between persistent retries (seconds) -->
+        <!-- Default: 1 -->
+        <persistent_retry_interval>5</persistent_retry_interval>
+        
+        <!-- Enable retry operations logging -->
+        <!-- Default: true -->
+        <enable_retry_logging>true</enable_retry_logging>
+        
+        <!-- Log directory for retry operations -->
+        <!-- Default: logs -->
+        <logs_dir>logs</logs_dir>
+        
+        <!-- WebSocket idle timeout in seconds -->
+        <idle_timeout>30</idle_timeout>
+        
+        <!-- Timeout during critical market open (9:13-9:17) in seconds -->
+        <critical_period_timeout>30</critical_period_timeout>
+        
+        <!-- Timeout if no message received for 2 minutes -->
+        <message_timeout>120</message_timeout>
+        
+        <!-- Idle check interval in seconds -->
+        <check_interval>5</check_interval>
+        
+        <!-- Initial retry delay in seconds -->
+        <base_retry_delay>2</base_retry_delay>
+        
+        <!-- Maximum retry delay in seconds -->
+        <max_retry_delay>60</max_retry_delay>
+
+        <!-- 60 seconds for offline market idle time in seconds -->
+        <offline_market_idle_time>60</offline_market_idle_time>
+    </retry>
+</trading_api_config>
